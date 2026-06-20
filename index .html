@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="রান্নাঘর - ঢাকার সেরা বাংলা রেস্তোরাঁ। খাঁটি বাংলা রান্না, পারিবারিক রেসিপি।" />
+  <title>রান্নাঘর | Authentic Bengali Restaurant</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Tabler Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css" />
+
+  <!-- আপনার CSS ফাইল -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       ✏️  সহজে এডিট করুন:
+       - রেস্তোরাঁর নাম পরিবর্তন করতে "রান্নাঘর" খুঁজুন ও বদলান
+       - ঠিকানা, ফোন, ইমেইল নিচের Contact section-এ আছে
+       - ডিশের নাম ও দাম "menu" section-এ আছে
+  ============================================================ -->
+
+  <!-- ── TODAY'S SPECIAL BANNER ── -->
+  <div class="special-banner">
+    ⭐ আজকের বিশেষ (Today's Special):
+    <span>Sorshe Ilish with Steamed Rice</span>
+    — মাত্র ৳ 850 | সীমিত পরিমাণ পাওয়া যাচ্ছে
+  </div>
+
+  <!-- ── NAVIGATION ── -->
+  <nav class="nav">
+    <div class="nav-logo">
+      রান্নাঘর <span>Rannaghar</span>
+    </div>
+    <div class="nav-links">
+      <a href="#story">আমাদের গল্প</a>
+      <a href="#menu">মেনু</a>
+      <a href="#why">বিশেষত্ব</a>
+      <a href="#contact">যোগাযোগ</a>
+      <a href="#contact" class="nav-cta">টেবিল বুক করুন</a>
+    </div>
+  </nav>
+
+  <!-- ── HERO SECTION ── -->
+  <section class="hero">
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <div class="hero-eyebrow">
+        ✦ সত্যিকারের বাংলা রান্না · Authentic Bengali Cuisine ✦
+      </div>
+
+      <!-- ✏️ মূল শিরোনাম পরিবর্তন করুন নিচে -->
+      <h1 class="hero-title">
+        Authentic Bengali<br />
+        Flavors from <span class="accent">Kolkata's Heart</span>
+      </h1>
+
+      <!-- ✏️ সাবটাইটেল পরিবর্তন করুন -->
+      <p class="hero-subtitle">
+        তিন প্রজন্মের পারিবারিক রেসিপি, হাতে বাটা মশলা, আর বাংলা আতিথেয়তার
+        উষ্ণতা — প্রতিটি পাতে আমাদের মায়ের রান্নাঘরের গল্প।
+      </p>
+
+      <div class="hero-btns">
+        <a href="#contact" class="btn-primary">আসুন · টেবিল বুক করুন</a>
+        <a href="#menu" class="btn-outline">আমাদের মেনু দেখুন</a>
+      </div>
+    </div>
+
+    <!-- Hero-তে ছোট ডিশ কার্ড -->
+    <div class="hero-dishes">
+      <div class="dish-card-mini">
+        <span class="dish-emoji">🐟</span>
+        <div>
+          <div class="d-name">Shorshe Ilish</div>
+          <div class="d-sub">সর্ষে ইলিশ</div>
+        </div>
+      </div>
+      <div class="dish-card-mini">
+        <span class="dish-emoji">🍖</span>
+        <div>
+          <div class="d-name">Kosha Mangsho</div>
+          <div class="d-sub">কষা মাংস</div>
+        </div>
+      </div>
+      <div class="dish-card-mini">
+        <span class="dish-emoji">🦐</span>
+        <div>
+          <div class="d-name">Chingri Malai</div>
+          <div class="d-sub">চিংড়ি মালাই</div>
+        </div>
+      </div>
+      <div class="dish-card-mini">
+        <span class="dish-emoji">🍮</span>
+        <div>
+          <div class="d-name">Mishti Doi</div>
+          <div class="d-sub">মিষ্টি দই</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── DIVIDER ── -->
+  <div class="divider">
+    <div class="divider-line"></div>
+    <span class="divider-icon">✦ ❋ ✦</span>
+    <div class="divider-line"></div>
+  </div>
+
+  <!-- ── OUR STORY ── -->
+  <section class="section" id="story">
+    <div class="story-grid">
+
+      <div class="story-text">
+        <p class="section-label">আমাদের গল্প · Our Story</p>
+        <h2 class="section-title">
+          ভালোবাসা আর <em>ঐতিহ্যের</em> রান্নাঘর
+        </h2>
+
+        <!-- ✏️ আপনার রেস্তোরাঁর গল্প এখানে লিখুন -->
+        <p>
+          ১৯৭৮ সালে দিদা কমলা চট্টোপাধ্যায় উত্তর কলকাতার শ্যামবাজারে
+          প্রতিবেশীদের জন্য রান্না শুরু করেছিলেন। সেই সপ্তাহান্তের আড্ডা
+          থেকেই জন্ম নিয়েছে রান্নাঘর।
+        </p>
+
+        <blockquote class="story-quote">
+          "রান্না শুধু খাবার নয়, ভালোবাসা।"<br />
+          <small>— Cooking is not just food, it is love.</small>
+        </blockquote>
+
+        <p>
+          আজ তাঁর নাতি-নাতনিরা সেই একই মাটির পাত্র, মশলার বাক্স আর
+          অলিখিত রেসিপি নিয়ে আপনার পাতে পরিবেশন করছেন।
+        </p>
+      </div>
+
+      <!-- ✏️ পরিসংখ্যান পরিবর্তন করুন -->
+      <div class="story-stats">
+        <div class="stat-item">
+          <span class="stat-num">১৯৭৮</span>
+          <span class="stat-label">প্রতিষ্ঠার সাল · Founded</span>
+        </div>
+        <hr class="stat-divider" />
+        <div class="stat-item">
+          <span class="stat-num">৩</span>
+          <span class="stat-label">প্রজন্মের রেসিপি · Generations</span>
+        </div>
+        <hr class="stat-divider" />
+        <div class="stat-item">
+          <span class="stat-num">৪০+</span>
+          <span class="stat-label">সিগনেচার পদ · Dishes</span>
+        </div>
+        <hr class="stat-divider" />
+        <div class="stat-item">
+          <span class="stat-num">★ ৪.৯</span>
+          <span class="stat-label">অতিথিদের রেটিং · Rating</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── MENU / SIGNATURE DISHES ── -->
+  <section class="menu-section" id="menu">
+    <div class="section-header">
+      <p class="section-label light">আমাদের পদ · Signature Dishes</p>
+      <h2 class="section-title light">যে স্বাদ <em>মনে থাকে</em></h2>
+    </div>
+
+    <div class="dishes-grid">
+
+      <!-- ✏️ প্রতিটি ডিশ কার্ড এডিট করুন: নাম, বাংলা নাম, বিবরণ, দাম -->
+
+      <!-- DISH 1 -->
+      <div class="dish-card">
+        <div class="dish-img img-fish">
+          <span>🐟</span>
+          <span class="dish-badge">Chef's Choice</span>
+        </div>
+        <div class="dish-body">
+          <h3 class="dish-name">Shorshe Ilish</h3>
+          <p class="dish-bengali">সর্ষে ইলিশ — Hilsa in Mustard</p>
+          <p class="dish-desc">
+            পদ্মার তাজা ইলিশ, কাঁচা সর্ষের পেস্ট আর কাঁচালঙ্কায় কলাপাতায়
+            মুড়িয়ে বাষ্পে রান্না — বাংলার সেরা স্বাদ।
+          </p>
+          <div class="dish-footer">
+            <span class="dish-price">৳ 850</span>
+            <button class="dish-order-btn">অর্ডার করুন</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- DISH 2 -->
+      <div class="dish-card">
+        <div class="dish-img img-prawn">
+          <span>🦐</span>
+          <span class="dish-badge bestseller">Bestseller</span>
+        </div>
+        <div class="dish-body">
+          <h3 class="dish-name">Chingri Malai Curry</h3>
+          <p class="dish-bengali">চিংড়ি মালাই কারি</p>
+          <p class="dish-desc">
+            বড় গলদা চিংড়ি নারকেল দুধ, এলাচ ও কেশর দিয়ে মিষ্টি-মসলাদার
+            ঝোলে রান্না।
+          </p>
+          <div class="dish-footer">
+            <span class="dish-price">৳ 780</span>
+            <button class="dish-order-btn">অর্ডার করুন</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- DISH 3 -->
+      <div class="dish-card">
+        <div class="dish-img img-mutton">
+          <span>🍖</span>
+        </div>
+        <div class="dish-body">
+          <h3 class="dish-name">Kosha Mangsho</h3>
+          <p class="dish-bengali">কষা মাংস — Braised Goat</p>
+          <p class="dish-desc">
+            ৪ ঘণ্টা ধীর আঁচে রান্না করা পাঁঠার মাংস, ক্যারামেলাইজড পেঁয়াজ
+            ও গোটা মশলায় — গাঢ়, সমৃদ্ধ, অবিস্মরণীয়।
+          </p>
+          <div class="dish-footer">
+            <span class="dish-price">৳ 720</span>
+            <button class="dish-order-btn">অর্ডার করুন</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- DISH 4 -->
+      <div class="dish-card">
+        <div class="dish-img img-begun">
+          <span>🍆</span>
+        </div>
+        <div class="dish-body">
+          <h3 class="dish-name">Begun Bhaja</h3>
+          <p class="dish-bengali">বেগুন ভাজা — Fried Aubergine</p>
+          <p class="dish-desc">
+            হলুদ-লঙ্কায় মাখানো মোটা বেগুন, সরিষার তেলে সোনালি করে ভাজা —
+            সরল, অনন্য।
+          </p>
+          <div class="dish-footer">
+            <span class="dish-price">৳ 180</span>
+            <button class="dish-order-btn">অর্ডার করুন</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- DISH 5 -->
+      <div class="dish-card">
+        <div class="dish-img img-mishti">
+          <span>🍮</span>
+          <span class="dish-badge">Traditional</span>
+        </div>
+        <div class="dish-body">
+          <h3 class="dish-name">Mishti Doi</h3>
+          <p class="dish-bengali">মিষ্টি দই — Sweet Yogurt</p>
+          <p class="dish-desc">
+            খেজুরের গুড়ে রাতভর মাটির পাত্রে গেঁজানো দই — টক-মিষ্টি,
+            অবিশ্বাস্য রকম মসৃণ।
+          </p>
+          <div class="dish-footer">
+            <span class="dish-price">৳ 150</span>
+            <button class="dish-order-btn">অর্ডার করুন</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- DISH 6 -->
+      <div class="dish-card">
+        <div class="dish-img img-sandesh">
+          <span>🍬</span>
+        </div>
+        <div class="dish-body">
+          <h3 class="dish-name">Sandesh</h3>
+          <p class="dish-bengali">সন্দেশ — Bengali Sweet</p>
+          <p class="dish-desc">
+            তাজা ছানায় হাতে তৈরি সন্দেশ, গোলাপজল ও পেস্তা দিয়ে — প্রতিটি
+            বাংলা ভোজের সেরা সমাপ্তি।
+          </p>
+          <div class="dish-footer">
+            <span class="dish-price">৳ 120</span>
+            <button class="dish-order-btn">অর্ডার করুন</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── WHY US ── -->
+  <section class="why-section" id="why">
+    <div class="section-header">
+      <p class="section-label">আমাদের বিশেষত্ব · What Sets Us Apart</p>
+      <h2 class="section-title">রান্নাঘরের <em>পার্থক্য</em></h2>
+    </div>
+
+    <div class="features-grid">
+
+      <!-- ✏️ প্রতিটি ফিচার কার্ড এডিট করুন -->
+
+      <div class="feature-card">
+        <span class="feature-icon">🏺</span>
+        <h3 class="feature-title">হাতে বাটা মশলা</h3>
+        <p class="feature-desc">
+          প্রতিদিন ভোরে হাতে বাটা মশলা — কোনো প্যাকেট নয়, কোনো শর্টকাট নয়।
+        </p>
+      </div>
+
+      <div class="feature-card">
+        <span class="feature-icon">📖</span>
+        <h3 class="feature-title">৩ প্রজন্মের রেসিপি</h3>
+        <p class="feature-desc">
+          পারিবারিক হাতের লেখায় সংরক্ষিত রেসিপি — কখনো বদলায়নি,
+          কখনো আপোস হয়নি।
+        </p>
+      </div>
+
+      <div class="feature-card">
+        <span class="feature-icon">🐟</span>
+        <h3 class="feature-title">পদ্মার তাজা ইলিশ</h3>
+        <p class="feature-desc">
+          সপ্তাহে দুবার পদ্মা নদী থেকে আসা তাজা ইলিশ — সর্ষে ঝোলের
+          একমাত্র যোগ্য মাছ।
+        </p>
+      </div>
+
+      <div class="feature-card">
+        <span class="feature-icon">🔥</span>
+        <h3 class="feature-title">মাটির উনুন</h3>
+        <p class="feature-desc">
+          আমাদের মাটির উনুনের ধোঁয়াটে মাটির স্বাদ কোনো আধুনিক চুলা
+          দিতে পারবে না।
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── TESTIMONIALS ── -->
+  <section class="testimonials-section">
+    <div class="section-header">
+      <p class="section-label">অতিথিদের কথা · Guest Stories</p>
+      <h2 class="section-title">আমাদের <em>অতিথিরা</em> বলছেন</h2>
+    </div>
+
+    <div class="testimonials-grid">
+
+      <!-- ✏️ রিভিউ এডিট করুন -->
+
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">
+          "শর্ষে ইলিশ খেয়ে মনে হলো সরাসরি দিদার রান্নাঘরে বসে আছি। কলকাতার
+          বাইরে এত খাঁটি স্বাদ আর কোথাও পাইনি।"
+        </p>
+        <div class="testimonial-author">
+          <div class="avatar av-1">SC</div>
+          <div>
+            <strong class="author-name">সপ্তর্ষি চক্রবর্তী</strong>
+            <span class="author-loc">ঢাকা · ফুড ক্রিটিক</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">
+          "পারিবারিক পুজোর ডিনারে প্রাইভেট রুম বুক করেছিলাম। স্টাফদের উষ্ণতা
+          মনে হলো নিজের বাড়িতে আছি। লুচি-কষা মাংস অসাধারণ ছিল।"
+        </p>
+        <div class="testimonial-author">
+          <div class="avatar av-2">PR</div>
+          <div>
+            <strong class="author-name">প্রিয়া রায় চৌধুরী</strong>
+            <span class="author-loc">চট্টগ্রাম · নিয়মিত অতিথি</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">
+          "মাটির পাত্রে মিষ্টি দই, দেওয়ালে আলপনা — বাংলার সংস্কৃতিতে
+          সম্পূর্ণ ডুবে গেলাম। খাবারের আগেই অনুভূতিটা পেয়ে গেলাম।"
+        </p>
+        <div class="testimonial-author">
+          <div class="avatar av-3">AR</div>
+          <div>
+            <strong class="author-name">আয়েশা রহমান</strong>
+            <span class="author-loc">সিলেট · প্রথমবারের অতিথি</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── FESTIVAL BANNER ── -->
+  <div class="festival-banner">
+    <div class="festival-text">
+      <h3 class="festival-title">🪔 উৎসব স্পেশাল মেনু</h3>
+      <p class="festival-sub">বছরের সেরা উৎসবে আমাদের বিশেষ ভোজে আমন্ত্রণ</p>
+    </div>
+    <div class="festival-badges">
+      <!-- ✏️ উৎসবের নাম যোগ বা পরিবর্তন করুন -->
+      <span class="festival-tag">🎭 দুর্গা পূজা</span>
+      <span class="festival-tag">🌸 পহেলা বৈশাখ</span>
+      <span class="festival-tag">🪔 দীপাবলি</span>
+      <span class="festival-tag">🐟 ইলিশ উৎসব</span>
+    </div>
+  </div>
+
+  <!-- ── CONTACT ── -->
+  <section class="contact-section" id="contact">
+    <p class="section-label light">আমাদের ঠিকানা · Find Us</p>
+    <h2 class="section-title light">
+      আসুন, আমাদের <em style="color:#D97748">অতিথি</em> হোন
+    </h2>
+
+    <div class="contact-grid">
+
+      <!-- LEFT: Contact Info -->
+      <div class="contact-info">
+
+        <!-- ✏️ ঠিকানা পরিবর্তন করুন -->
+        <div class="contact-item">
+          <div class="contact-icon">
+            <i class="ti ti-map-pin"></i>
+          </div>
+          <div>
+            <p class="contact-label">ঠিকানা · Address</p>
+            <p class="contact-value">
+              ১২ রবীন্দ্র সরণি, শ্যামবাজার<br />
+              ঢাকা ১২০৫, বাংলাদেশ
+            </p>
+          </div>
+        </div>
+
+        <!-- ✏️ ফোন নম্বর পরিবর্তন করুন -->
+        <div class="contact-item">
+          <div class="contact-icon">
+            <i class="ti ti-phone"></i>
+          </div>
+          <div>
+            <p class="contact-label">রিজার্ভেশন · Reservations</p>
+            <p class="contact-value">+880 1712-345678</p>
+          </div>
+        </div>
+
+        <!-- ✏️ ইমেইল পরিবর্তন করুন -->
+        <div class="contact-item">
+          <div class="contact-icon">
+            <i class="ti ti-mail"></i>
+          </div>
+          <div>
+            <p class="contact-label">ইভেন্ট ও ক্যাটারিং</p>
+            <p class="contact-value">events@rannaghar.com.bd</p>
+          </div>
+        </div>
+
+        <!-- ✏️ খোলার সময় পরিবর্তন করুন -->
+        <div class="contact-item">
+          <div class="contact-icon">
+            <i class="ti ti-clock"></i>
+          </div>
+          <div>
+            <p class="contact-label">খোলার সময় · Hours</p>
+            <p class="contact-value">
+              সোম–শুক্র: দুপুর ১২টা – বিকেল ৩টা, রাত ৭টা – ১১টা<br />
+              শনি–রবি: দুপুর ১২টা – রাত ১১টা
+            </p>
+          </div>
+        </div>
+
+        <!-- Social Links -->
+        <div class="social-links">
+          <!-- ✏️ সোশ্যাল মিডিয়া লিংক পরিবর্তন করুন href="..." এ -->
+          <a href="https://facebook.com" target="_blank" class="social-link" title="Facebook">
+            <i class="ti ti-brand-facebook"></i>
+          </a>
+          <a href="https://instagram.com" target="_blank" class="social-link" title="Instagram">
+            <i class="ti ti-brand-instagram"></i>
+          </a>
+          <a href="https://youtube.com" target="_blank" class="social-link" title="YouTube">
+            <i class="ti ti-brand-youtube"></i>
+          </a>
+          <a href="#" class="social-link" title="Google Reviews">
+            <i class="ti ti-star"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- RIGHT: Map + Event Booking -->
+      <div class="contact-right">
+
+        <!-- ✏️ Google Maps embed এখানে বসান -->
+        <!-- Maps পেতে: maps.google.com → Share → Embed a map → HTML কপি করুন -->
+        <!-- নিচের <div> মুছে <iframe> দিন -->
+        <div class="map-placeholder">
+          <i class="ti ti-map" style="font-size:40px; color:#4A7C43; opacity:0.6;"></i>
+          <p>১২ রবীন্দ্র সরণি, শ্যামবাজার, ঢাকা</p>
+          <small>এখানে আপনার Google Maps iframe বসান</small>
+        </div>
+
+        <!-- ✏️ ইভেন্ট বুকিং বক্স -->
+        <div class="event-box">
+          <h3 class="event-title">প্রাইভেট ইভেন্ট বুক করুন</h3>
+          <p class="event-desc">
+            জন্মদিন, বিবাহবার্ষিকী, কর্পোরেট ডিনার বা পারিবারিক পুজো —
+            ১০ থেকে ৮০ জনের ব্যবস্থা আছে।
+          </p>
+          <!-- ✏️ ইমেইল ঠিকানা পরিবর্তন করুন -->
+          <a href="mailto:events@rannaghar.com.bd" class="btn-primary">
+            ইমেইল করুন →
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="footer-logo">রান্নাঘর Rannaghar</div>
+    <div class="footer-tagline">অতিথি দেবো ভব · Atithi Devo Bhava</div>
+    <!-- ✏️ কপিরাইট সাল ও নাম পরিবর্তন করুন -->
+    <div class="footer-copy">© ২০২৪ রান্নাঘর · সর্বস্বত্ব সংরক্ষিত</div>
+  </footer>
+
+  <!-- ── WHATSAPP FLOATING BUTTON ── -->
+  <!-- ✏️ WhatsApp নম্বর পরিবর্তন করুন href এ: wa.me/[দেশকোড][নম্বর] -->
+  <a href="https://wa.me/8801712345678" target="_blank" class="whatsapp-btn" title="WhatsApp এ যোগাযোগ করুন">
+    <i class="ti ti-brand-whatsapp"></i>
+  </a>
+
+</body>
+</html>

@@ -1,0 +1,1078 @@
+/* ============================================================
+   রান্নাঘর — Rannaghar Bengali Restaurant
+   style.css
+
+   ✏️  এডিট গাইড:
+   - রঙ পরিবর্তন করতে :root এর ভেরিয়েবল বদলান (নিচে)
+   - ফন্ট পরিবর্তন করতে font-family লাইন খুঁজুন
+   - সাইজ বড়/ছোট করতে px/rem মান পরিবর্তন করুন
+============================================================ */
+
+
+/* ────────────────────────────────────────────
+   রঙের ভেরিয়েবল — Color Variables
+   এখানে রঙ পরিবর্তন করলে পুরো সাইটে বদলাবে
+──────────────────────────────────────────── */
+:root {
+  --terracotta:       #C4522A;   /* মূল লাল-কমলা রঙ */
+  --terracotta-light: #D97748;   /* হালকা টেরাকোটা */
+  --terracotta-dark:  #8B3A1C;   /* গাঢ় টেরাকোটা */
+  --mustard:          #D4A017;   /* সোনালি হলুদ */
+  --mustard-light:    #F0C040;   /* হালকা সোনালি */
+  --cream:            #FDF6E3;   /* ক্রিম সাদা (পেইজ ব্যাকগ্রাউন্ড) */
+  --cream-dark:       #F5E6C8;   /* একটু গাঢ় ক্রিম */
+  --forest:           #2D5A27;   /* সবুজ */
+  --forest-light:     #4A7C43;   /* হালকা সবুজ */
+  --dark:             #1A0F00;   /* গাঢ় কালো-বাদামি */
+  --text-main:        #2C1810;   /* মূল টেক্সট রঙ */
+  --text-muted:       #6B4226;   /* হালকা টেক্সট রঙ */
+  --gold:             #C9922A;   /* সোনালি */
+}
+
+
+/* ────────────────────────────────────────────
+   RESET & BASE
+──────────────────────────────────────────── */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;  /* smooth scroll চালু */
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--cream);
+  color: var(--text-main);
+  overflow-x: hidden;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+
+/* ────────────────────────────────────────────
+   TYPOGRAPHY — ফন্ট স্টাইল
+──────────────────────────────────────────── */
+h1, h2, h3, .section-title, .hero-title, .dish-name {
+  font-family: 'Playfair Display', serif;
+  line-height: 1.25;
+}
+
+.section-label {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--terracotta);
+  margin-bottom: 10px;
+}
+
+.section-label.light {
+  color: var(--mustard-light);
+}
+
+.section-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--text-main);
+  margin-bottom: 24px;
+}
+
+.section-title.light {
+  color: var(--cream);
+}
+
+.section-title em {
+  color: var(--terracotta);
+  font-style: italic;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+
+/* ────────────────────────────────────────────
+   BUTTONS — বাটন
+──────────────────────────────────────────── */
+.btn-primary {
+  display: inline-block;
+  background: var(--terracotta);
+  color: white;
+  padding: 13px 28px;
+  border-radius: 8px;
+  border: none;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  letter-spacing: 0.3px;
+  transition: background 0.2s, transform 0.2s;
+  font-family: 'Inter', sans-serif;
+}
+
+.btn-primary:hover {
+  background: var(--terracotta-light);
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  display: inline-block;
+  background: transparent;
+  color: var(--mustard-light);
+  padding: 13px 28px;
+  border-radius: 8px;
+  border: 1.5px solid rgba(212, 160, 23, 0.6);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+  font-family: 'Inter', sans-serif;
+}
+
+.btn-outline:hover {
+  background: rgba(212, 160, 23, 0.1);
+  border-color: var(--mustard-light);
+}
+
+
+/* ────────────────────────────────────────────
+   TODAY'S SPECIAL BANNER — আজকের বিশেষ
+──────────────────────────────────────────── */
+.special-banner {
+  background: var(--mustard);
+  color: var(--dark);
+  text-align: center;
+  padding: 10px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.special-banner span {
+  font-weight: 400;
+  margin: 0 6px;
+}
+
+
+/* ────────────────────────────────────────────
+   NAVIGATION — নেভিগেশন
+──────────────────────────────────────────── */
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(26, 15, 0, 0.96);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 48px;
+  border-bottom: 1px solid rgba(212, 160, 23, 0.25);
+}
+
+.nav-logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  color: var(--mustard-light);
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.nav-logo span {
+  color: var(--terracotta-light);
+  font-style: italic;
+  margin-left: 6px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+  align-items: center;
+}
+
+.nav-links a {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.4px;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover {
+  color: var(--mustard-light);
+}
+
+.nav-links .nav-cta {
+  background: var(--terracotta);
+  color: white;
+  padding: 8px 18px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.nav-links .nav-cta:hover {
+  background: var(--terracotta-light);
+  color: white;
+}
+
+
+/* ────────────────────────────────────────────
+   HERO SECTION — হিরো
+──────────────────────────────────────────── */
+.hero {
+  position: relative;
+  min-height: 580px;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(135deg, #1A0F00 0%, #2D1A08 50%, #1A0F00 100%);
+  overflow: hidden;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 20% 50%, rgba(196, 82, 42, 0.15) 0%, transparent 50%),
+    radial-gradient(circle at 80% 30%, rgba(212, 160, 23, 0.10) 0%, transparent 40%);
+  pointer-events: none;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 580px;
+  padding: 64px 48px;
+}
+
+.hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(212, 160, 23, 0.12);
+  border: 1px solid rgba(212, 160, 23, 0.4);
+  color: var(--mustard-light);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  padding: 6px 16px;
+  border-radius: 20px;
+  margin-bottom: 22px;
+}
+
+.hero-title {
+  font-size: 48px;
+  font-weight: 700;
+  color: var(--cream);
+  line-height: 1.15;
+  margin-bottom: 20px;
+}
+
+.hero-title .accent {
+  color: var(--mustard-light);
+  font-style: italic;
+}
+
+.hero-subtitle {
+  font-size: 16px;
+  color: rgba(253, 246, 227, 0.72);
+  line-height: 1.75;
+  margin-bottom: 32px;
+  max-width: 480px;
+}
+
+.hero-btns {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+/* Hero-তে ডিশ কার্ড */
+.hero-dishes {
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  padding: 32px;
+}
+
+.dish-card-mini {
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(212, 160, 23, 0.2);
+  border-radius: 12px;
+  padding: 14px 18px;
+  width: 100%;
+  max-width: 240px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.dish-card-mini:hover {
+  border-color: rgba(212, 160, 23, 0.5);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.dish-emoji {
+  font-size: 50px;
+  flex-shrink: 0;
+}
+
+.d-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--cream);
+}
+
+.d-sub {
+  font-size: 11px;
+  color: rgba(253, 246, 227, 0.5);
+  margin-top: 3px;
+}
+
+
+/* ────────────────────────────────────────────
+   DIVIDER — ডিভাইডার
+──────────────────────────────────────────── */
+.divider {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 48px;
+  background: var(--cream-dark);
+}
+
+.divider-line {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(to right, transparent, var(--gold), transparent);
+  opacity: 0.4;
+}
+
+.divider-icon {
+  color: var(--gold);
+  font-size: 18px;
+  opacity: 0.65;
+}
+
+
+/* ────────────────────────────────────────────
+   OUR STORY — আমাদের গল্প
+──────────────────────────────────────────── */
+.section {
+  padding: 72px 48px;
+}
+
+.story-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 56px;
+  align-items: center;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.story-text p {
+  font-size: 15px;
+  line-height: 1.85;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+
+.story-quote {
+  font-family: 'Playfair Display', serif;
+  font-size: 17px;
+  color: var(--text-main);
+  font-style: italic;
+  border-left: 3px solid var(--terracotta);
+  padding: 12px 20px;
+  margin: 24px 0;
+  line-height: 1.65;
+  background: rgba(196, 82, 42, 0.05);
+  border-radius: 0 8px 8px 0;
+}
+
+.story-quote small {
+  font-size: 12px;
+  color: var(--text-muted);
+  font-style: normal;
+  display: block;
+  margin-top: 8px;
+}
+
+/* Stats box */
+.story-stats {
+  background: var(--terracotta-dark);
+  border-radius: 16px;
+  padding: 40px 36px;
+  position: relative;
+  overflow: hidden;
+}
+
+.story-stats::before {
+  content: '';
+  position: absolute;
+  top: -40px;
+  right: -40px;
+  width: 140px;
+  height: 140px;
+  background: rgba(212, 160, 23, 0.12);
+  border-radius: 50%;
+}
+
+.stat-item {
+  text-align: center;
+  padding: 8px 0;
+}
+
+.stat-num {
+  display: block;
+  font-family: 'Playfair Display', serif;
+  font-size: 44px;
+  font-weight: 700;
+  color: var(--mustard-light);
+}
+
+.stat-label {
+  display: block;
+  font-size: 13px;
+  color: rgba(253, 246, 227, 0.75);
+  margin-top: 4px;
+}
+
+.stat-divider {
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  margin: 18px 0;
+}
+
+
+/* ────────────────────────────────────────────
+   MENU SECTION — মেনু
+──────────────────────────────────────────── */
+.menu-section {
+  background: var(--dark);
+  padding: 72px 48px;
+}
+
+.menu-section .section-title em {
+  color: var(--mustard-light);
+}
+
+.dishes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 40px;
+  max-width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ডিশ কার্ড */
+.dish-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(212, 160, 23, 0.15);
+  border-radius: 12px;
+  overflow: hidden;
+  transition: border-color 0.25s, background 0.25s, transform 0.25s;
+  cursor: pointer;
+}
+
+.dish-card:hover {
+  border-color: rgba(212, 160, 23, 0.5);
+  background: rgba(255, 255, 255, 0.08);
+  transform: translateY(-4px);
+}
+
+/* ডিশ ছবির জায়গা (emoji দিয়ে) */
+.dish-img {
+  height: 140px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 54px;
+  position: relative;
+}
+
+/* ✏️ ডিশের ব্যাকগ্রাউন্ড রঙ পরিবর্তন করুন */
+.img-fish    { background: linear-gradient(135deg, #1a3a2a, #0f2418); }
+.img-prawn   { background: linear-gradient(135deg, #2a1a10, #1a0f06); }
+.img-mutton  { background: linear-gradient(135deg, #2a0f0f, #180a0a); }
+.img-begun   { background: linear-gradient(135deg, #1a102a, #0f0818); }
+.img-mishti  { background: linear-gradient(135deg, #2a1a00, #1a1000); }
+.img-sandesh { background: linear-gradient(135deg, #2a2510, #1a1a08); }
+
+.dish-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: var(--terracotta);
+  color: white;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 3px 9px;
+  border-radius: 10px;
+}
+
+.dish-badge.bestseller {
+  background: var(--mustard);
+  color: var(--dark);
+}
+
+.dish-body {
+  padding: 18px 18px 20px;
+}
+
+.dish-name {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--cream);
+  margin-bottom: 4px;
+}
+
+.dish-bengali {
+  font-size: 11px;
+  color: var(--mustard);
+  margin-bottom: 10px;
+  font-style: italic;
+}
+
+.dish-desc {
+  font-size: 12.5px;
+  color: rgba(253, 246, 227, 0.6);
+  line-height: 1.65;
+  margin-bottom: 14px;
+}
+
+.dish-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dish-price {
+  font-family: 'Playfair Display', serif;
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--mustard-light);
+}
+
+.dish-order-btn {
+  background: transparent;
+  border: 1px solid rgba(196, 82, 42, 0.5);
+  color: var(--terracotta-light);
+  font-size: 11px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+  font-family: 'Inter', sans-serif;
+}
+
+.dish-order-btn:hover {
+  background: var(--terracotta);
+  color: white;
+  border-color: var(--terracotta);
+}
+
+
+/* ────────────────────────────────────────────
+   WHY US — আমাদের বিশেষত্ব
+──────────────────────────────────────────── */
+.why-section {
+  background: var(--cream-dark);
+  padding: 72px 48px;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-top: 44px;
+  max-width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.feature-card {
+  text-align: center;
+  padding: 32px 20px;
+  background: var(--cream);
+  border-radius: 12px;
+  border: 1px solid rgba(196, 82, 42, 0.15);
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.feature-card:hover {
+  border-color: var(--terracotta);
+  transform: translateY(-3px);
+}
+
+.feature-icon {
+  font-size: 38px;
+  display: block;
+  margin-bottom: 16px;
+}
+
+.feature-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--terracotta-dark);
+  margin-bottom: 10px;
+}
+
+.feature-desc {
+  font-size: 13px;
+  color: var(--text-muted);
+  line-height: 1.65;
+}
+
+
+/* ────────────────────────────────────────────
+   TESTIMONIALS — রিভিউ
+──────────────────────────────────────────── */
+.testimonials-section {
+  padding: 72px 48px;
+  background: var(--cream);
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 40px;
+  max-width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.testimonial-card {
+  background: var(--cream-dark);
+  border-radius: 12px;
+  padding: 26px;
+  border: 1px solid rgba(196, 82, 42, 0.12);
+  position: relative;
+}
+
+/* বড় উদ্ধৃতি চিহ্ন */
+.testimonial-card::before {
+  content: '"';
+  font-family: 'Playfair Display', serif;
+  font-size: 80px;
+  color: var(--terracotta);
+  opacity: 0.15;
+  position: absolute;
+  top: 4px;
+  left: 14px;
+  line-height: 1;
+  pointer-events: none;
+}
+
+.stars {
+  color: var(--mustard);
+  font-size: 15px;
+  margin-bottom: 14px;
+  letter-spacing: 2px;
+}
+
+.testimonial-text {
+  font-size: 13.5px;
+  line-height: 1.75;
+  color: var(--text-muted);
+  margin-bottom: 18px;
+  font-style: italic;
+}
+
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Avatar circle */
+.avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 13px;
+  color: white;
+  flex-shrink: 0;
+}
+
+.av-1 { background: var(--terracotta); }
+.av-2 { background: var(--forest); }
+.av-3 { background: var(--mustard); color: var(--dark); }
+
+.author-name {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-main);
+  margin-bottom: 2px;
+}
+
+.author-loc {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+
+/* ────────────────────────────────────────────
+   FESTIVAL BANNER — উৎসব ব্যানার
+──────────────────────────────────────────── */
+.festival-banner {
+  background: var(--forest);
+  padding: 36px 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.festival-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--mustard-light);
+  margin-bottom: 6px;
+}
+
+.festival-sub {
+  font-size: 13px;
+  color: rgba(253, 246, 227, 0.75);
+}
+
+.festival-badges {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.festival-tag {
+  background: rgba(212, 160, 23, 0.15);
+  border: 1px solid rgba(212, 160, 23, 0.4);
+  color: var(--mustard-light);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 7px 16px;
+  border-radius: 20px;
+}
+
+
+/* ────────────────────────────────────────────
+   CONTACT — যোগাযোগ
+──────────────────────────────────────────── */
+.contact-section {
+  background: var(--dark);
+  padding: 72px 48px;
+  max-width: 100%;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 56px;
+  margin-top: 40px;
+  max-width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.contact-item {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 28px;
+  align-items: flex-start;
+}
+
+.contact-icon {
+  width: 42px;
+  height: 42px;
+  background: rgba(196, 82, 42, 0.18);
+  border: 1px solid rgba(196, 82, 42, 0.4);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  flex-shrink: 0;
+  color: var(--terracotta-light);
+}
+
+.contact-label {
+  font-size: 10px;
+  color: rgba(253, 246, 227, 0.45);
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  margin-bottom: 5px;
+}
+
+.contact-value {
+  font-size: 14px;
+  color: var(--cream);
+  font-weight: 500;
+  line-height: 1.65;
+}
+
+/* Social links */
+.social-links {
+  display: flex;
+  gap: 12px;
+  margin-top: 32px;
+}
+
+.social-link {
+  width: 40px;
+  height: 40px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 18px;
+  transition: background 0.2s, border-color 0.2s, color 0.2s;
+}
+
+.social-link:hover {
+  background: var(--terracotta);
+  border-color: var(--terracotta);
+  color: white;
+}
+
+/* Map placeholder */
+.map-placeholder {
+  background: #0f1a0f;
+  border: 1px solid rgba(45, 90, 39, 0.4);
+  border-radius: 12px;
+  height: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: rgba(253, 246, 227, 0.45);
+  font-size: 13px;
+  text-align: center;
+  padding: 20px;
+}
+
+.map-placeholder small {
+  font-size: 11px;
+  opacity: 0.5;
+}
+
+/* ✏️ Google Maps iframe হলে এই স্টাইল ব্যবহার করুন */
+.map-placeholder iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  border-radius: 10px;
+}
+
+/* Event booking box */
+.event-box {
+  margin-top: 20px;
+  background: rgba(45, 90, 39, 0.15);
+  border: 1px solid rgba(45, 90, 39, 0.3);
+  border-radius: 10px;
+  padding: 24px;
+}
+
+.event-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--mustard-light);
+  margin-bottom: 10px;
+}
+
+.event-desc {
+  font-size: 13px;
+  color: rgba(253, 246, 227, 0.65);
+  line-height: 1.75;
+  margin-bottom: 16px;
+}
+
+
+/* ────────────────────────────────────────────
+   FOOTER — ফুটার
+──────────────────────────────────────────── */
+.footer {
+  background: #0f0900;
+  padding: 24px 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  border-top: 1px solid rgba(212, 160, 23, 0.15);
+}
+
+.footer-logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  color: var(--mustard);
+  font-weight: 700;
+}
+
+.footer-tagline {
+  font-size: 13px;
+  color: rgba(212, 160, 23, 0.5);
+  font-style: italic;
+}
+
+.footer-copy {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.28);
+}
+
+
+/* ────────────────────────────────────────────
+   WHATSAPP FLOATING BUTTON
+──────────────────────────────────────────── */
+.whatsapp-btn {
+  position: fixed;
+  bottom: 28px;
+  right: 28px;
+  width: 56px;
+  height: 56px;
+  background: #25D366;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  color: white;
+  box-shadow: 0 4px 18px rgba(37, 211, 102, 0.4);
+  z-index: 999;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.whatsapp-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 24px rgba(37, 211, 102, 0.55);
+}
+
+
+/* ────────────────────────────────────────────
+   RESPONSIVE — মোবাইল ডিজাইন
+──────────────────────────────────────────── */
+@media (max-width: 900px) {
+  .nav {
+    padding: 12px 20px;
+  }
+  .nav-links {
+    display: none; /* মোবাইলে হাইড */
+  }
+  .hero {
+    flex-direction: column;
+    min-height: auto;
+    padding-bottom: 40px;
+  }
+  .hero-content {
+    padding: 40px 20px 24px;
+    max-width: 100%;
+  }
+  .hero-title { font-size: 32px; }
+  .hero-dishes {
+    position: relative;
+    width: 100%;
+    padding: 0 20px 32px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .dish-card-mini {
+    max-width: 160px;
+  }
+  .story-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .dishes-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+  .section,
+  .menu-section,
+  .why-section,
+  .testimonials-section,
+  .contact-section {
+    padding: 48px 20px;
+  }
+  .footer {
+    padding: 20px;
+    flex-direction: column;
+    text-align: center;
+  }
+  .festival-banner {
+    padding: 28px 20px;
+    flex-direction: column;
+    text-align: center;
+  }
+  .section-title { font-size: 26px; }
+}
+
+@media (max-width: 560px) {
+  .dishes-grid {
+    grid-template-columns: 1fr;
+  }
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+  .hero-title { font-size: 28px; }
+  .hero-btns {
+    flex-direction: column;
+  }
+  .btn-primary,
+  .btn-outline {
+    text-align: center;
+  }
+}
+.order-btn {
+  padding: 10px 20px;
+  background: green;
+  color: rgb(255, 142, 36);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
